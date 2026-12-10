@@ -64,15 +64,15 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Musixmatch is an Italian music data company and platform for users to search and share song lyrics with translations. Musixmatch has 80 million users, 8 million songs with their respective lyrics, and 115+ employees.
+Musixmatch is a global music data, technology and services company that provides music intelligence, rights administration, and tools to ensure accurate attribution, discovery, and monetisation of music worldwide. It serves publishers, songwriters, platforms, and distributors, offering a large verified lyrics catalog, royalty management, and data solutions across 250+ languages, trusted by hundreds of thousands of music publishers and millions of songwriters.
 
-**Areas:** Lyrics · Music · Translation
+**Areas:** Lyrics · Music · Translation · Data · Royalties · Catalog · API · MusicTech
 
 ## Musixmatch on APIs.io
 
 Everything profiled for Musixmatch is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/musixmatch/](https://apis.io/providers/musixmatch/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (7)
 
 - [Musixmatch Album API](https://apis.io/apis/musixmatch/musixmatch-album-api/) — The Album API from Musixmatch — 2 operation(s) for album.
 - [Musixmatch Artist API](https://apis.io/apis/musixmatch/musixmatch-artist-api/) — The Artist API from Musixmatch — 4 operation(s) for artist.
@@ -80,22 +80,34 @@ Everything profiled for Musixmatch is published on APIs.io rather than in this r
 - [Musixmatch Snippets API](https://apis.io/apis/musixmatch/musixmatch-snippets-api/) — The Snippets API from Musixmatch — 1 operation(s) for snippets.
 - [Musixmatch Subtitle API](https://apis.io/apis/musixmatch/musixmatch-subtitle-api/) — The Subtitle API from Musixmatch — 2 operation(s) for subtitle.
 - [Musixmatch Track API](https://apis.io/apis/musixmatch/musixmatch-track-api/) — The Track API from Musixmatch — 5 operation(s) for track.
+- [Musixmatch Snippet API](https://apis.io/apis/musixmatch/musixmatch-snippet-api/) — The Snippet API from Musixmatch, for snippet.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/musixmatch/](https://apis.io/graphqls/musixmatch/musixmatch-graphql/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Musixmatch Agentic Access](https://apis.io/agentic-access/musixmatch/musixmatch-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [a Album object](https://apis.io/schemas/musixmatch/musixmatch-album/)
+- [a Artist object](https://apis.io/schemas/musixmatch/musixmatch-artist/)
+- [a Lyrics object](https://apis.io/schemas/musixmatch/musixmatch-lyrics/)
+- [a Snippet object](https://apis.io/schemas/musixmatch/musixmatch-snippet/)
+- [a Subtitle object](https://apis.io/schemas/musixmatch/musixmatch-subtitle/)
+- [a Track object](https://apis.io/schemas/musixmatch/musixmatch-track/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Musixmatch Context](https://apis.io/jsonld/musixmatch/musixmatch-context/)
 
 #### Collections (6)
 
@@ -107,6 +119,12 @@ Postman and Open Collection request collections.
 - [Musixmatch Album Snippets API](https://apis.io/collections/musixmatch/open-musixmatch-snippets-api/)
 - [Musixmatch Album Subtitle API](https://apis.io/collections/musixmatch/open-musixmatch-subtitle-api/)
 - [Musixmatch Album Track API](https://apis.io/collections/musixmatch/open-musixmatch-track-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Musixmatch API Rules](https://apis.io/rules/musixmatch/musixmatch-rules/)
 
 #### Security (2)
 
@@ -138,24 +156,30 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.musixmatch.com/)
+- [Documentation](https://developer.musixmatch.com/documentation)
+- [Getting started](https://docs.musixmatch.com/getting-started)
+- [API reference](https://docs.musixmatch.com/llms.txt)
+- [Pricing](https://developer.musixmatch.com/plans)
+- [Support](https://support.musixmatch.com/)
 - [Blog](https://blog.musixmatch.com/)
 - [Privacy policy](https://about.musixmatch.com/privacy-policy)
 - [GitHub](https://github.com/musixmatch)
+- [Status](https://status.musixmatch.com/status/main)
 
 ## API Evangelist rating
 
-**Kin Score 31.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
-| Contract quality | 42.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 57.1 |
+| Contract quality | 51.1 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 31.6 |
+| Access clarity | 29.8 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 22.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -178,8 +202,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/musixmatch/](https://apis.io/providers/musixmatch/).
 
