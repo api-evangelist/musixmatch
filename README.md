@@ -72,7 +72,7 @@ Musixmatch is a global music data, technology and services company that provides
 
 Everything profiled for Musixmatch is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/musixmatch/](https://apis.io/providers/musixmatch/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (9)
 
 - [Musixmatch Album API](https://apis.io/apis/musixmatch/musixmatch-album-api/) — The Album API from Musixmatch — 2 operation(s) for album.
 - [Musixmatch Artist API](https://apis.io/apis/musixmatch/musixmatch-artist-api/) — The Artist API from Musixmatch — 4 operation(s) for artist.
@@ -80,7 +80,9 @@ Everything profiled for Musixmatch is published on APIs.io rather than in this r
 - [Musixmatch Snippets API](https://apis.io/apis/musixmatch/musixmatch-snippets-api/) — The Snippets API from Musixmatch — 1 operation(s) for snippets.
 - [Musixmatch Subtitle API](https://apis.io/apis/musixmatch/musixmatch-subtitle-api/) — The Subtitle API from Musixmatch — 2 operation(s) for subtitle.
 - [Musixmatch Track API](https://apis.io/apis/musixmatch/musixmatch-track-api/) — The Track API from Musixmatch — 5 operation(s) for track.
-- [Musixmatch Snippet API](https://apis.io/apis/musixmatch/musixmatch-snippet-api/) — The Snippet API from Musixmatch, for snippet.
+- [Musixmatch Charts API](https://apis.io/apis/musixmatch/musixmatch-charts-api/) — Retrieve top-ranking tracks and artists, typically based on country, as well as lists of available music genres.
+- [Musixmatch Enterprise API](https://apis.io/apis/musixmatch/musixmatch-enterprise-api/) — **For more details on the Enterprise integration refer to the** [official documentation.](https://docs.musixmatch.com/enterprise-integration/introduction)
+- [Musixmatch Matcher API](https://apis.io/apis/musixmatch/musixmatch-matcher-api/) — Match an external piece of information (like a title and artist) to a track in the Musixmatch catalog to retrieve its track ID, lyrics, or syncs.
 
 ### Published properties
 
